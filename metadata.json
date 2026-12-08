@@ -1,0 +1,6 @@
+{
+  "name": "NeoCam Y2K",
+  "description": "Cámara Y2K verde neón ciudad con aro de luz frontal personalizable, efectos retro, marcos neón, timestamps, stickers importables, galería interna y exportación rápida para Instagram y TikTok.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">NeoCam Y2K</string>
+    <string name="welcome_pdaniel">Bienvenido pdaniel</string>
+
+    <string name="nav_camera">Cámara</string>
+    <string name="nav_gallery">Galería</string>
+    <string name="nav_customize">Fondo</string>
+
+    <string name="camera_permission_title">Activa la cámara</string>
+    <string name="camera_permission_desc">Permite el acceso a la cámara para tomar fotos.</string>
+    <string name="camera_permission_button">Permitir</string>
+
+    <string name="ring_light_label">Aro de Luz</string>
+    <string name="ring_light_intensity">Intensidad</string>
+    <string name="ring_light_color">Color</string>
+    <string name="retro_effects_label">Efectos</string>
+    <string name="neon_frames_label">Marcos</string>
+    <string name="timestamp_label">Fecha</string>
+    <string name="stickers_label">Stickers</string>
+    <string name="import_sticker_button">Importar</string>
+    <string name="clear_stickers_button">Limpiar</string>
+
+    <string name="quick_save_success">Guardada en Galería ✓</string>
+    <string name="share_instagram">Instagram</string>
+    <string name="share_tiktok">TikTok</string>
+    <string name="share_more">Más</string>
+    <string name="save_to_gallery">Guardar</string>
+
+    <string name="gallery_title">Galería</string>
+    <string name="gallery_empty_title">Sin fotos todavía</string>
+    <string name="gallery_empty_desc">Las fotos que tomes aquí aparecerán en esta galería.</string>
+    <string name="gallery_go_camera">Abrir Cámara</string>
+
+    <string name="customize_title">Personalizar</string>
+    <string name="customize_bg_section">Fondo</string>
+    <string name="customize_bg_import">Elegir foto de fondo</string>
+    <string name="customize_stickers_section">Stickers importados</string>
+
+    <string name="cd_shutter">Tomar foto</string>
+    <string name="cd_flip_camera">Cambiar cámara</string>
+    <string name="cd_ring_toggle">Aro de luz</string>
+    <string name="cd_close">Cerrar</string>
+    <string name="cd_delete_photo">Borrar foto</string>
+</resources>
